@@ -1,0 +1,29 @@
+{
+  "generationParameters": {
+    "generationDate": "Sun Nov 09 2025 01:42:08 GMT-0300 (Argentina Standard Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "https://apps-v2.psolutions.tech:50023/sap/opu/odata/sap/ZUS_ODATA_VIEW_TRAVEL_M_CDS",
+    "appName": "zus_travel_m",
+    "appTitle": "Travel Managing",
+    "appDescription": "An SAP Fiori application.",
+    "appNamespace": "",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.108.31",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.19.3",
+    "template": "List Report Page V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "ZUS_ODATA_VIEW_TRAVEL_M"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
